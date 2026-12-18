@@ -6,6 +6,7 @@
   <img src="docs/images/medusa-readme.png" width="256" height="192" alt="Medusa SH171 original ship design, rendered by the game" />
 </p>
 <p align="center">
+  <a href="#build-and-run"><img alt="Platform: macOS 14+" src="https://img.shields.io/badge/apple-macOS%2014%2B-lightgrey?logo=apple&amp;logoColor=white" /></a>
   <a href="https://github.com/stephenlclarke/l337/actions/workflows/ci.yml"><img alt="CI on main" src="https://github.com/stephenlclarke/l337/actions/workflows/ci.yml/badge.svg?branch=main" /></a>
   <a href="https://github.com/stephenlclarke/l337/actions/workflows/unit-tests.yml"><img alt="Isolated unit tests on main" src="https://github.com/stephenlclarke/l337/actions/workflows/unit-tests.yml/badge.svg?branch=main" /></a>
   <a href="https://github.com/stephenlclarke/l337/actions/workflows/dependency-review.yml"><img alt="Dependency Review" src="https://github.com/stephenlclarke/l337/actions/workflows/dependency-review.yml/badge.svg?event=pull_request" /></a>
